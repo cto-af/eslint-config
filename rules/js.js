@@ -425,6 +425,7 @@ export const rules = {
   'n/prefer-process-get-builtin-module': 'off',
   'n/prefer-promises/dns': 'off',
   'n/prefer-promises/fs': 'off',
+  'n/require-child-process-timeout': 'off',
 
   // [ReDoS](https://makenowjust-labs.github.io/recheck/docs/usage/as-eslint-plugin/)
   'redos/no-vulnerable': 'error',

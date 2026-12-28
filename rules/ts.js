@@ -263,9 +263,11 @@ export const rules = {
   '@typescript-eslint/no-unsafe-enum-comparison': 'error',
   '@typescript-eslint/no-unsafe-function-type': 'error',
   '@typescript-eslint/no-unsafe-member-access': 'off', // Can't config
+  '@typescript-eslint/no-unsafe-operand': 'error',
   '@typescript-eslint/no-unsafe-return': 'off', // Can't config
   '@typescript-eslint/no-unsafe-type-assertion': 'off', // Used all the time
   '@typescript-eslint/no-unsafe-unary-minus': 'error',
+  '@typescript-eslint/no-unused-destructure-type-properties': 'off', // Seems intentional
   '@typescript-eslint/no-unused-expressions': 'error',
   '@typescript-eslint/no-unused-private-class-members': 'error',
   '@typescript-eslint/no-unused-vars': [
