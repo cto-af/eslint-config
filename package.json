@@ -19,25 +19,26 @@
     "url": "git+https://github.com/cto-af/eslint-config.git"
   },
   "dependencies": {
-    "@eslint/json": "~2.1.1",
-    "@stylistic/eslint-plugin": "~6.0.1",
-    "eslint-plugin-n": "~18.5.0",
+    "@eslint/json": "~2.1.2",
+    "@stylistic/eslint-plugin": "~6.1.0",
+    "eslint-plugin-n": "~18.6.0",
     "eslint-plugin-redos": "~4.6.2",
-    "globals": "~17.14.0"
+    "globals": "~17.15.0"
   },
   "devDependencies": {
     "@cto.af/eslint-plugin-meta": "^4.0.0",
-    "@cto.af/ncurc": "^0.0.3",
-    "@eslint/markdown": "^9.0.0",
-    "@typescript/native": "npm:typescript@^7.0.2",
-    "eslint": "^10.15.0",
+    "@cto.af/ncurc": "^0.0.4",
+    "@eslint/core": "^1.2.1",
+    "@eslint/markdown": "^9.1.0",
+    "@typescript/native": "npm:typescript@^7.1.2",
+    "eslint": "^10.17.0",
     "eslint-plugin-ava": "^18.0.0",
-    "eslint-plugin-jsdoc": "^65.4.12",
+    "eslint-plugin-jsdoc": "^65.9.0",
     "eslint-plugin-mocha": "^12.0.2",
     "typescript": "npm:@typescript/typescript6@^6.0.2",
-    "typescript-eslint": "^8.73.0"
+    "typescript-eslint": "^8.76.0"
   },
-  "packageManager": "pnpm@12.22.0",
+  "packageManager": "pnpm@12.30.1",
   "engines": {
     "node": ">=22"
   }
